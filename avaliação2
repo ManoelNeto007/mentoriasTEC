@@ -1,0 +1,18 @@
+import java.util.Scanner;
+void main() {
+
+    float cel, far, kev;
+    Scanner sc = new Scanner(System.in);
+
+    System.out.println("Digite o valor a ser convertido em Celsius.");
+    cel = sc.nextFloat();
+    far = cel*1.8f;
+    far = far + 32;
+
+    kev = cel + 273.15f;
+
+    System.out.println(cel);
+    System.out.println(far);
+    System.out.println(kev);
+
+  }
