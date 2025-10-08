@@ -1,0 +1,27 @@
+
+    import java.util.Scanner; // Biblioteca para a função scanner
+
+    void main() {
+        Scanner sc = new Scanner(System.in); // iniciado objeto scanner
+
+        float nm1, nm2, nm3, nm4, nm5, nm6, nm7, nm8; // variaveis de nota
+
+        System.out.println("Digite as 8 notas abaixo: ");
+        nm1 = sc.nextFloat();
+        nm2 = sc.nextFloat();
+        nm3 = sc.nextFloat();
+        nm4 = sc.nextFloat();
+        nm5 = sc.nextFloat();
+        nm6 = sc.nextFloat();
+        nm7 = sc.nextFloat();
+        nm8 = sc.nextFloat();
+        // repetir 8 vezes
+        System.out.println("1º bimestre "+(nm1+nm2)/2f);
+        System.out.println("2º bimestre "+(nm3+nm4)/2f);
+        System.out.println("1ºSemestre "+(nm1+nm2+nm3+nm4)/4f);
+        System.out.println("3º bimestre "+(nm5+nm6)/2f);
+        System.out.println("4º bimestre "+(nm7+nm8)/2f);
+        System.out.println("2ºSemestre "+(nm5+nm6+nm7+nm8)/4f);
+        System.out.println("Sua nota final foi "+(nm1+nm2+nm3+nm4+nm5+nm6+nm7+nm8)/8f);
+
+    }
